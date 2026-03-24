@@ -1,0 +1,14 @@
+# Replace with your actual GCP project IDs
+service_project_id = "your-service-project-id" # Service project where resources are provisioned
+host_project_id    = "your-host-project-id"    # Host project containing the Shared VPC
+
+region                = "us-central1"
+vpc_name              = "shared-vpc"            # Shared VPC name in host project
+subnet_instances      = "shared-vpc-subnet-vms" # Subnet for VM instances
+machine_type          = "e2-small"
+disk_size_gb          = 20
+mig_base_name         = "cymbal-web"
+mig_min_replicas      = 2
+mig_max_replicas      = 6
+autoscaler_target_cpu = 0.6
+network_tags          = ["allow-health-checks", "iap-ssh", "webserver"]

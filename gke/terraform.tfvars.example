@@ -1,0 +1,16 @@
+# Replace with your actual GCP project IDs
+project_id   = "your-service-project-id" # Service project where GKE cluster is provisioned
+region       = "us-central1"
+cluster_name = "gke-cls-ace-demo"
+
+# Shared VPC configuration
+vpc_project_id  = "your-host-project-id"  # Host project containing the Shared VPC
+network_name    = "shared-vpc"            # Shared VPC name
+subnet_name     = "shared-vpc-subnet-gke" # Subnet for GKE nodes
+pods_range_name = "gke-pods-range"        # Secondary range for pods
+svc_range_name  = "gke-services-range"    # Secondary range for services
+
+# GKE security and identity
+authenticator_security_group = "gke-security-groups@yourdomain.com"
+node_service_account         = "gke-node-sa@your-service-project-id.iam.gserviceaccount.com"
+default_workload_pool        = "your-service-project-id.svc.id.goog"

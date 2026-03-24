@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cymbal-web
+  namespace: cymbal
+  labels:
+    app.kubernetes.io/name: cymbal-web
+    app.kubernetes.io/component: frontend
+    app.kubernetes.io/managed-by: kubectl
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: cymbal-web
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP

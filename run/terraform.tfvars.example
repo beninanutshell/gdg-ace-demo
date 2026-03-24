@@ -1,0 +1,8 @@
+# Replace with your actual GCP project ID
+project_id = "your-service-project-id"
+
+region = "us-central1"
+
+# Replace with your Artifact Registry image path
+# Format: REGION-docker.pkg.dev/PROJECT_ID/REPOSITORY/IMAGE:TAG
+image = "us-central1-docker.pkg.dev/your-service-project-id/your-docker-repo/cymbal-web:run"

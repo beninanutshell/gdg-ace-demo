@@ -1,0 +1,6 @@
+# Cloud Functions framework (mandatory for 2nd gen)
+functions-framework==3.*
+
+# Google Cloud client libraries
+google-cloud-bigquery==3.*
+google-cloud-core==2.*

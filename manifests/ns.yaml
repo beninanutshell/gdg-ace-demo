@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: cymbal
+  labels:
+    app.kubernetes.io/name: cymbal
+    app.kubernetes.io/managed-by: kubectl

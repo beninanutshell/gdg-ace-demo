@@ -1,0 +1,12 @@
+# Replace with your actual GCP project ID (service project)
+project_id = "your-service-project-id"
+
+region                   = "us-central1"
+bq_location              = "US"
+function_name            = "receipt-processor"
+pubsub_topic_name        = "retail-receipts"
+bq_dataset_id            = "retail_demo"
+bq_table_id              = "transactions"
+function_max_instances   = 10
+function_timeout_seconds = 60
+function_memory          = "256Mi"
